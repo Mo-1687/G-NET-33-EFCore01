@@ -2,7 +2,6 @@
 
 using var context = new BookStoreContext();
 
-context.Database.EnsureCreated();
 
 Console.WriteLine("Database created successfully.");
 
